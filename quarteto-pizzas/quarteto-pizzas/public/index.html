@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quarteto Pizzas | Sabor em boa companhia</title>
+<meta name="description" content="Pizzas artesanais com qualidade premium e delivery rápido. Faça seu pedido online.">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#">Quarteto <span>Pizzas</span></a>
+  <button class="btn gold" id="cartBtn">Carrinho (<span id="cartCount">0</span>)</button>
+</header>
+
+<section class="hero">
+  <div>
+    <p id="status" class="pill">Carregando</p>
+    <h1>Sabor em boa companhia.</h1>
+    <p class="lead">Pizzas artesanais, qualidade premium e delivery rápido, direto da nossa cozinha para a sua mesa.</p>
+    <a class="btn gold" href="#menu">Ver cardápio</a>
+  </div>
+  <img src="img/hero.jpg" alt="Equipe do Quarteto Pizzas">
+</section>
+
+<nav id="cats" class="cats" aria-label="Categorias"></nav>
+<main id="menu" class="wrap"></main>
+
+<dialog id="prodDlg"><div id="pd"></div></dialog>
+
+<dialog id="cartDlg">
+  <div class="pad">
+    <div class="row sp"><h2 style="margin:0">Seu pedido</h2><button class="btn ghost sm" id="closeCart">Fechar</button></div>
+    <div id="cartBody">
+      <div id="ci"></div>
+      <div id="tot" class="tot"></div>
+      <form id="of" class="stack">
+        <div class="seg">
+          <label class="opt"><input type="radio" name="type" value="entrega" checked><span>Entrega</span></label>
+          <label class="opt"><input type="radio" name="type" value="retirada"><span>Retirada</span></label>
+        </div>
+        <label>Nome<input name="cname" required autocomplete="name"></label>
+        <label>WhatsApp<input name="phone" type="tel" required autocomplete="tel" placeholder="(94) 90000-0000"></label>
+        <label id="addrL">Endereço completo<textarea name="address" rows="2" placeholder="Rua, número, bairro e referência"></textarea></label>
+        <label>Pagamento
+          <select name="payment"><option>Pix</option><option>Cartão na entrega</option><option>Dinheiro</option></select>
+        </label>
+        <label id="chL" hidden>Troco para quanto?<input name="change" placeholder="Ex.: R$ 100"></label>
+        <label>Observações<input name="notes" maxlength="300"></label>
+        <p id="oe" class="err" role="alert"></p>
+        <button class="btn gold" id="sb">Enviar pedido</button>
+      </form>
+    </div>
+    <div id="done" hidden></div>
+  </div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>

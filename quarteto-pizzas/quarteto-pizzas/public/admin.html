@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel | Quarteto Pizzas</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login" class="login">
+  <form id="lf">
+    <h1 style="font-size:3rem">Quarteto <span style="color:var(--gold)">Pizzas</span></h1>
+    <p class="mut">Painel de gestão</p>
+    <input id="u" placeholder="Usuário" autocomplete="username" required>
+    <input id="p" type="password" placeholder="Senha" autocomplete="current-password" required>
+    <p id="le" class="err" role="alert"></p>
+    <button class="btn gold">Entrar</button>
+  </form>
+</div>
+<div id="app" hidden>
+  <header class="top">
+    <a class="brand" href="/admin.html">Quarteto <span>Pizzas</span></a>
+    <nav class="tabs" id="tabs"></nav>
+    <button id="out" class="btn ghost sm">Sair</button>
+  </header>
+  <main id="view" class="wrap"></main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+<script src="admin.js"></script>
+</body>
+</html>
